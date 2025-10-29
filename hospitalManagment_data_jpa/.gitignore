@@ -31,3 +31,5 @@ build/
 
 ### VS Code ###
 .vscode/
+
+.hospitalManagment_data_jpa/src/main/resources/*.properties
